@@ -1,0 +1,65 @@
+﻿@model IEnumerable<Productcrud.Models.ProductModel>
+
+@{
+    ViewBag.Title = "GetAllProdDetails";
+}
+
+<h2>GetAllProdDetails</h2>
+
+<p>
+    @Html.ActionLink("Create New", "Addprod")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(e => e.ProdId)
+        </th>
+        <th>
+            @Html.DisplayNameFor(e => e.Prodname)
+        </th>
+        <th>
+            @Html.DisplayNameFor(e => e.Price)
+        </th>
+        <th>
+            @Html.DisplayNameFor(e => e.Rating)
+        </th>
+        <th>
+            @Html.DisplayNameFor(e => e.Mfplace)
+        </th>
+        <th>
+            @Html.DisplayNameFor(e => e.MFDate)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var s in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(e => s.ProdId)
+        </td>
+        <td>
+            @Html.DisplayFor(e => s.Prodname)
+        </td>
+        <td>
+            @Html.DisplayFor(e => s.Price)
+        </td>
+        <td>
+            @Html.DisplayFor(e => s.Rating)
+        </td>
+        <td>
+            @Html.DisplayFor(e => s.Mfplace)
+        </td>
+        <td>
+            @Html.DisplayFor(e => s.MFDate)
+        </td>
+        <td>
+        <td>
+                @Html.ActionLink("Edit", "UpdateProdDetails", new { id = s.ProdId })
+                @Html.ActionLink("Delete", "DeleteProduct", new { id = s.ProdId })
+            </td>
+
+        </td>
+    </tr>
+}
+
+</table>

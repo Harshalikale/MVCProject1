@@ -1,0 +1,49 @@
+﻿@model Productcrud.Models.ProductModel
+@{
+    ViewBag.Title = "Addprod";
+}
+
+<h2>Addprod</h2>
+
+@using (Html.BeginForm())
+{
+    <table>
+        <tr>
+            <td>@Html.LabelFor(e => e.ProdId) </td>
+            <td>@Html.EditorFor(e => e.ProdId) </td>
+            <td>@Html.ValidationMessageFor(e => e.ProdId) </td>
+        </tr>
+        <tr>
+            <td>@Html.LabelFor(e => e.Prodname) </td>
+            <td>@Html.EditorFor(e => e.Prodname) </td>
+            <td>@Html.ValidationMessageFor(e => e.Prodname) </td>
+        </tr>
+        <tr>
+            <td>@Html.LabelFor(e => e.Price) </td>
+            <td>@Html.EditorFor(e => e.Price) </td>
+            <td>@Html.ValidationMessageFor(e => e.Price) </td>
+        </tr>
+        <tr>
+            <td>@Html.LabelFor(e => e.Rating) </td>
+            <td>@Html.EditorFor(e => e.Rating) </td>
+            <td>@Html.ValidationMessageFor(e => e.Rating) </td>
+        </tr>
+        <tr>
+            <td>@Html.LabelFor(e => e.Mfplace) </td>
+            <td>@Html.EditorFor(e => e.Mfplace) </td>
+            <td>@Html.ValidationMessageFor(e => e.Mfplace) </td>
+        </tr>
+        
+        <tr>
+            <td>@Html.LabelFor(e => e.MFDate) </td>
+            <td>@Html.EditorFor(e => e.MFDate) </td>
+            <td>@Html.ValidationMessageFor(e => e.MFDate) </td>
+        </tr>
+        <tr>
+            <td><input type="Submit" value="Button" /></td>
+        </tr>
+
+    </table>
+
+}
+<span>@ViewBag.Msg</span>
